@@ -19,6 +19,11 @@
 | `expert_validation/` | Набір для експертної валідації еталона (502 пари), інструкція, скрипти | п. 2.8.1 |
 | `mission_hire_mvp/` | MVP на Streamlit | розд. 4 |
 
+## Дані
+
+Через обмеження GitHub на розмір файлів повний набір даних (`data.zip`, 49 МБ) винесено в розділ **Releases**: [Releases → v1.0](../../releases/tag/v1.0).
+Щоб відтворити експерименти, завантаж `data.zip`, розпакуй його в папку `data/` у корені репозиторію і запусти ноутбуки з папки `notebooks/` по черзі.
+
 ## Відтворення
 
 Ноутбуки розраховані на Google Colab (GPU T4). Запускайте в порядку: Data_Generator → Data_Preprocessing → Semantic_Search → RAG_Experiment_fixed → PGVector_Latency. Усі випадкові процедури використовують seed = 42.

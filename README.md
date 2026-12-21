@@ -10,13 +10,12 @@
 | `notebooks/llm_text.py` | Модуль LLM-переписування вільних текстів (створюється генератором) | п. 2.4.5 |
 | `notebooks/Data_Preprocessing_MH.ipynb` | Знеособлення, очищення, поділ dev/test, фільтр F, фрагменти анкет | п. 2.5 |
 | `notebooks/Semantic_Search_MH.ipynb` | Експеримент 1: «Ветеран+», BM25, dense, гібрид | п. 3.1–3.5 |
-| `notebooks/RAG_Experiment_MH_fixed.ipynb` | Експеримент 2: RAG-помічник (конфігурації A, B, C) | п. 3.6 |
+| `notebooks/RAG_Experiment_MH.ipynb` | Експеримент 2: RAG-помічник (конфігурації A, B, C) | п. 3.6 |
 | `notebooks/PGVector_Latency_MH.ipynb` | Експеримент 3: затримка pgvector (HNSW, IVFFlat) | п. 3.7 |
 | `data/mission_hire_synthetic.zip` | Згенерований набір даних | п. 2.4.1 |
 | `data/processed.zip` | Опрацьовані дані (splits, filter_F, qrels, kb_chunks) | п. 2.5 |
 | `data/llm_cache.sqlite` | Кеш відповідей LLM для відтворення без API-ключа | п. 2.8.4 |
-| `results/exp1_results.zip`, `results/exp2_results_fixed.zip` | Результати Експериментів 1 і 2 | розд. 3 |
-| `expert_validation/` | Набір для експертної валідації еталона (502 пари), інструкція, скрипти | п. 2.8.1 |
+| `results/exp1_results.zip`, `results/exp2_results.zip` | Результати Експериментів 1 і 2 | розд. 3 |
 | `mission_hire_mvp/` | MVP на Streamlit | розд. 4 |
 
 ## Дані
